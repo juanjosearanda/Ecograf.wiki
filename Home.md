@@ -1,17 +1,13 @@
-Welcome to the Ecograf wiki!
+## Welcome to the Ecograf wiki!
 
-_**Ecograf**_ is a software to assist the cardiologist when quantifying the Diastolic Function (FD) or blood filling of the Left Ventricle (LV), with which Heart Transplant Rejection as well as other disorders can be determined. 
+Ecograf is advanced software designed to support cardiologists in quantifying Diastolic Function (FD), specifically focusing on assessing the blood filling of the Left Ventricle (LV). This critical analysis aids in identifying conditions such as Heart Transplant Rejection and various other cardiac disorders.
 
-The echocardiographic images provide a non-invasive strategic to measure significant parameters. Among the significant parameters to be calculated are the peaks of the velocity of the blood flow that fills the ventricle, the areas under the two flow curves, and the times of the different filling steps.
+Utilizing non-invasive echocardiographic images, the software strategically measures key parameters. These include the peaks of blood flow velocity during ventricular filling, areas under the two flow curves, and timings of different filling phases.
 
-Measuring the Systolic Function (FS) or LV emptying: the Ejection Fraction: This is a decisive parameter to assess the need for a transplant.
+In addition to Diastolic Function, Ecograf facilitates the measurement of Systolic Function (FS) or LV emptying, crucially assessing Ejection Fraction—a pivotal determinant for transplant necessity.
 
-Other indices of great diagnostic value are: 
-Heart Muscle Mass, Cardiac Output and Index, Wall Thickness, Circumferential and Southern Stress and Body Surface Area.
-Calculate Pulmonary Artery Hypertension.
-Calculate the Aortic Pressure Gradient.
+The software offers a comprehensive array of diagnostic indices, including Heart Muscle Mass, Cardiac Output and Index, Wall Thickness, Circumferential and Southern Stress, Body Surface Area, Pulmonary Artery Hypertension calculation, and Aortic Pressure Gradient assessment.
 
-To study the movement of the LV walls throughout the cardiac cycle from image sequences corresponding to a complete heartbeat, to measure its Segmental Contractility (CS) ["Wall Stress"], which is of extraordinary importance in the diagnosis and evolutionary study of ischemic pathologies, mainly infarctions. 
+One noteworthy feature of Ecograf is its capability to study the movement of LV walls throughout the cardiac cycle. By analyzing image sequences corresponding to a complete heartbeat, it precisely measures Segmental Contractility (CS), also known as "Wall Stress." This measurement holds extraordinary importance in diagnosing and studying the progression of ischemic pathologies, particularly infarctions.
 
-"The research to automate this measurement is framed within the most current trends worldwide, which is supported by the literature consulted"
-
+It's worth noting that ongoing research to automate these measurements aligns with current global trends, as supported by relevant literature.
