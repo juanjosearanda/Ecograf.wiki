@@ -7,9 +7,13 @@ Widely adopted, EcoGraf found its place in all hospitals equipped with Echocardi
 Simultaneously, the development of Radio-Tk, alongside the incorporation of EcoGraf and other medical image processing equipment, marked the inception of the first components of an Image Storage and Transmission System—PACS. This groundbreaking integration stands as one of the most significant applications of Image Processing in the realm of digital images applied to medicine today.
 
 References
+
 [DePa93] De Paep,G.; Bijnens,B.; Herregods,M-C.; Suetens,P. y Van de Werf,F. “An Open Enviroment for Quantification of Left Ventricular Function Using UltraSound Images” Comp. in Cardiology, London, UK, September 5-8, 1993, pp 647-650
+
 [Brui93] Bruining,N.; Krams,R.; Passchier,H.; Meij,S.; de Feijter,P.; y Keane,D. “A Modular Hard and Software System for the Analysis of Cardiac Signals: Application to Real-Time Pressure-Volume Loops” Comp. in Cardiology, London, UK, September 5-8, 1993, pp 161-164
+
 [Khoo93] Khoor,S.; Szaboki,F.; Nieberl,J.; Khoor,M.; Kekes,E. “A New Method of Echocardiographic Edge Detection Using Velocity Maps” Comp. in Cardiology, London, UK, September 5-8, 1993, pp 623-625
+
 [Szab91] Szabóki,F.; Nieberl,J.; Khoor,S. y Märcz,I. “Real Time Automatic Doppler Echocardiographic Evaluation of Left Ventricular Function”. Comp. in Cardiology, September 23-26, 1991, Venice, Italy pp 277-280
 
 *****
